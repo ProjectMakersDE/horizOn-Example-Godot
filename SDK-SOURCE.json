@@ -1,7 +1,7 @@
 {
   "repository": "ProjectMakersDE/horizOn-SDK-Godot",
-  "commit": "fb39a25c82e9aed9a68abbf912443b4d76fc15ab",
-  "source": "release tag v1.14.0",
+  "commit": "817ec5107a463f95d1ade4c5bcb45ac63c376cb1",
+  "source": "release tag v1.15.0",
   "configurationTemplates": {
     "addons/horizon_sdk/horizon_config.tres": "config/official-sdk/horizon_config.tres.example"
   },
@@ -10,7 +10,7 @@
       "sha256": "163f45abdd5603ac7ff97993e812b7d7ba0e66c88c48d7caba061942d6d510dd"
     },
     "addons/horizon_sdk/README.md": {
-      "sha256": "c5caf56922896ce963787e569de3ded4ea43655d5bc4408d7e11dd960338aa73"
+      "sha256": "a1495542c7b9b5850eb408ea3501c89708c8d0196be00bc90978481639b0dd8a"
     },
     "addons/horizon_sdk/core/achievements.gd": {
       "sha256": "aae6295319285f104d5c7306a3df3dd3232d91161136a7b7cf6d3eab46caa359"
@@ -82,7 +82,7 @@
       "sha256": "e59af2e6a3b6d37087839dcf34e88254ced07bd7a1a517fa21ac1b4798d0f087"
     },
     "addons/horizon_sdk/core/leaderboard.gd": {
-      "sha256": "85e2207a34eb9f166907775d7b5796910898d06aed0c4fc821e1cdb7f119cf69"
+      "sha256": "89ceb87f94d25419f73ddbe6b099d0e10b870b1b3799922aa16dd69b4535140b"
     },
     "addons/horizon_sdk/core/leaderboard.gd.uid": {
       "sha256": "d7a142b0477e3eeb2d8a7042df869eb93927adff39b5aeb164b5edfdca092a91"
@@ -142,7 +142,7 @@
       "sha256": "95e3af313d4f77398024a58db7289bc17f1fa71feb1d7334cb7d0d2475b0f9c0"
     },
     "addons/horizon_sdk/core/validated_actions.gd": {
-      "sha256": "ca227834c85f5651635717f5b196bc0ac7bcabe9fe555472f44f7cdfed4af5dd"
+      "sha256": "74fd7088dbff14bd404de1f92c1c9189b74c31077d5cade4ade0456df6ced4f6"
     },
     "addons/horizon_sdk/core/validated_actions.gd.uid": {
       "sha256": "c7175bc58a649c06d4137b7f7679c94f72f59b28d0b5439933e6be211e598b8e"
@@ -205,7 +205,7 @@
       "sha256": "fc7d089e05d4d35909ed91e81583fda6d2ae2801f3a44257a4fac352ed28b9f2"
     },
     "addons/horizon_sdk/examples/features/leaderboard_example.gd": {
-      "sha256": "ca4821343320cf06e6acf93e1f0f56f83839908973e668b5da33d9a43ea76fc8"
+      "sha256": "44173af7fd7452ad6530c0af3f2327e1dadae86e1b8a816b7f7d6d5e89bc8a81"
     },
     "addons/horizon_sdk/examples/features/localization_example.gd": {
       "sha256": "730c90e5f0c8533ca7c6598c04e68f164b0a2b701b708b815270e9a5f774ce2a"
@@ -328,7 +328,7 @@
       "sha256": "d6d65930ad89e384ab31b06b54559f8b2bdfde44f1656dad70defb890b69a49b"
     },
     "addons/horizon_sdk/horizon_sdk.gd": {
-      "sha256": "1b4af2371245d0676b01bedbc07821da7bfe5b3e10c3a1602cf67741647fc46f"
+      "sha256": "4ddb329c78e34b7f6758f6beed210238dfc8d3e73f12c5ccab895ce89868580f"
     },
     "addons/horizon_sdk/horizon_sdk.gd.uid": {
       "sha256": "0a90c3f2c005ba7483524318aaccfa397eb439b89263237b3d051821c771e78c"
@@ -430,7 +430,7 @@
       "sha256": "c6d88670ddf0a8bb8b99bfec95413b957403f3991a0fbebbbfea97b2c77c128c"
     },
     "addons/horizon_sdk/plugin.cfg": {
-      "sha256": "2500d261c892da21c3dfa0b3b9db050020ca057eb9bedcb614348af8cf182d46"
+      "sha256": "32273876aa1281fc9c09976fde85764bb2a639daa4bc51c8445e8960b6f05add"
     },
     "addons/horizon_sdk/utils/error_codes.gd": {
       "sha256": "6fe73100ad98247775bcf0232572b700db67b93b03eda35da444ba95a69180c7"
@@ -445,5 +445,5 @@
       "sha256": "79a14bc808577b2f68ad654840b03ccf9701ea8f3a69db1aa6b878eec5cd3bfc"
     }
   },
-  "tag": "v1.14.0"
+  "tag": "v1.15.0"
 }

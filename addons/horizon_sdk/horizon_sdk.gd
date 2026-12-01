@@ -17,7 +17,7 @@
 extends Node
 
 ## SDK Version
-const VERSION := "1.14.0"
+const VERSION := "1.15.0"
 
 ## Config resource path
 const CONFIG_PATH := "res://addons/horizon_sdk/horizon_config.tres"
@@ -163,7 +163,7 @@ func _initializeManagers() -> void:
 
 	# Leaderboard
 	leaderboard = HorizonLeaderboard.new()
-	leaderboard.initialize(_http, _logger, auth)
+	leaderboard.initialize(_http, _logger, auth, playerValues)
 
 	# Validated Actions (clears the leaderboard cache after an accepted board run)
 	validatedActions = HorizonValidatedActions.new()
