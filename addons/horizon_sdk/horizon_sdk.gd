@@ -17,7 +17,11 @@
 extends Node
 
 ## SDK Version
-const VERSION := "1.15.0"
+const VERSION := "1.16.0"
+
+## Identity for Steam Web API tickets passed to Horizon.auth.signInSteam() and linkSteam():
+## Steam.getAuthTicketForWebApi(Horizon.STEAM_TICKET_IDENTITY)
+const STEAM_TICKET_IDENTITY := HorizonAuth.STEAM_TICKET_IDENTITY
 
 ## Config resource path
 const CONFIG_PATH := "res://addons/horizon_sdk/horizon_config.tres"
